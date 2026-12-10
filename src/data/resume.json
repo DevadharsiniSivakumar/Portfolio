@@ -1,5 +1,5 @@
 {
-  "resumeUrl": "https://drive.google.com/file/d/1l2fv83kGMBqFOUSouoAY4aYh-hVM8j9o/view?usp=drive_link",
+  "resumeUrl": "https://drive.google.com/drive/folders/1gFXzQFuoWg82vfUSkEAMMgMmwCeguuLw?usp=sharing",
   "email": "devadharsini.s2024cse@sece.ac.in",
   "phone": "+91 9345806517",
   "linkedin": "https://linkedin.com/in/devadharsini-sivakumar",
@@ -9,42 +9,39 @@
   "hackerrank": "https://www.hackerrank.com/profile/devadharsinisiv1",
   "skillrack": "https://www.skillrack.com/profile/devadharsini",
   "leetcodeStats": {
-    "solved": "300+",
-    "rating": 1564,
-    "badge": "Active Solver"
+    "solved": "350+",
+    "rating": 1904,
+    "badge": "Max Rating 1904"
   },
   "codechefStats": {
-    "solved": "150+",
-    "rating": 1600,
-    "badge": "4 Star (Bronze)"
+    "solved": "130+",
+    "badge": "Bronze Badge"
   },
   "hackerrankStats": {
-    "solved": "200+",
-    "badge": "3 Star C & Python"
+    "badge": "4★ Java • 3★ Python • 3★ C"
   },
   "skillrackStats": {
-    "solved": "1200+",
-    "rank": 350
+    "solved": "1200+"
   },
   "education": [
     {
-      "degree": "Bachelor of Engineering in Computer Science and Engineering (B.E. CSE)",
+      "degree": "B.E. Computer Science and Engineering",
       "institution": "Sri Eshwar College of Engineering",
-      "year": "2024 - 2028",
-      "gpa": "8.23 CGPA",
+      "year": "2024–2028",
+      "gpa": "8.40 CGPA",
       "details": "Specialized study in Computer Science. Core focuses on Machine Learning algorithms, Data Structures and Analysis, and Autonomous Robotics. Active member in student technical leagues and hackathons."
     },
     {
-      "degree": "Higher Secondary Certificate (HSC)",
+      "degree": "HSC",
       "institution": "Bannari Amman Public School",
-      "year": "2022 - 2024",
+      "year": "2022–2024",
       "gpa": "83%",
       "details": "Focused on Mathematics, Physics, Chemistry, and Computer Science."
     },
     {
-      "degree": "Secondary School Leaving Certificate (SSLC)",
+      "degree": "SSLC",
       "institution": "Bannari Amman Public School",
-      "year": "2020 - 2022",
+      "year": "2020–2022",
       "gpa": "94%",
       "details": "Completed secondary education with top honors in Science and Mathematics."
     }

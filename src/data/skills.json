@@ -1,54 +1,67 @@
 [
   {
-    "category": "Languages & Core Concepts",
+    "category": "Programming Languages",
     "items": [
-      { "name": "Python", "level": "Expert", "projectsUsed": ["Aura – AI Beauty Concierge Platform", "Monocular Depth Estimation using Edge AI – Ignus A3D", "Autonomous Sand Excavation Rover – Exelerate XD"] },
-      { "name": "C++ [Basics]", "level": "Proficient", "projectsUsed": ["Autonomous Sand Excavation Rover – Exelerate XD", "Competitive Programming"] },
-      { "name": "Java", "level": "Proficient", "projectsUsed": ["Competitive Programming"] },
-      { "name": "C", "level": "Expert", "projectsUsed": ["Competitive Programming"] },
-      { "name": "DSA", "level": "Expert", "projectsUsed": ["Competitive Programming"] },
-      { "name": "OOPS", "level": "Expert", "projectsUsed": ["All Projects"] },
-      { "name": "DBMS", "level": "Proficient", "projectsUsed": ["Aura – AI Beauty Concierge Platform"] }
+      { "name": "Java", "projectsUsed": ["Competitive Programming"] },
+      { "name": "Python", "projectsUsed": ["AMDSF", "Aura", "IGNUS A3D", "Autonomous Sand Excavation Rover"] },
+      { "name": "C", "projectsUsed": ["Competitive Programming"] },
+      { "name": "C++ (Basics)", "projectsUsed": ["Autonomous Sand Excavation Rover", "Competitive Programming"] }
     ]
   },
   {
-    "category": "Robotics & Autonomy",
+    "category": "Core Computer Science",
     "items": [
-      { "name": "ROS2", "level": "Expert", "projectsUsed": ["Autonomous Sand Excavation Rover – Exelerate XD"] },
-      { "name": "Sensor Fusion", "level": "Proficient", "projectsUsed": ["Autonomous Sand Excavation Rover – Exelerate XD"] },
-      { "name": "AprilTags", "level": "Expert", "projectsUsed": ["Autonomous Sand Excavation Rover – Exelerate XD"] },
-      { "name": "Navigation & Localization", "level": "Expert", "projectsUsed": ["Autonomous Sand Excavation Rover – Exelerate XD"] },
-      { "name": "RTAB-Map SLAM", "level": "Expert", "projectsUsed": ["Autonomous Sand Excavation Rover – Exelerate XD"] }
+      { "name": "Data Structures and Algorithms (DSA)", "projectsUsed": ["Competitive Programming", "AMDSF"] },
+      { "name": "Object-Oriented Programming (OOPS)", "projectsUsed": ["All Projects"] },
+      { "name": "Database Management Systems (DBMS)", "projectsUsed": ["Aura", "AMDSF"] },
+      { "name": "Operating Systems (OS)", "projectsUsed": ["ROS2 & Embedded Systems"] }
     ]
   },
   {
-    "category": "Machine Learning",
+    "category": "AI / Machine Learning",
     "items": [
-      { "name": "PyTorch", "level": "Expert", "projectsUsed": ["Monocular Depth Estimation using Edge AI – Ignus A3D", "Aura – AI Beauty Concierge Platform"] },
-      { "name": "TensorFlow", "level": "Proficient", "projectsUsed": ["Monocular Depth Estimation using Edge AI – Ignus A3D"] },
-      { "name": "LangChain", "level": "Proficient", "projectsUsed": ["Aura – AI Beauty Concierge Platform"] },
-      { "name": "MiDaS (DPT-Hybrid)", "level": "Expert", "projectsUsed": ["Monocular Depth Estimation using Edge AI – Ignus A3D"] },
-      { "name": "YOLOv8 & Deep SORT", "level": "Expert", "projectsUsed": ["Monocular Depth Estimation using Edge AI – Ignus A3D"] }
+      { "name": "Machine Learning", "projectsUsed": ["IGNUS A3D", "Aura"] },
+      { "name": "Deep Learning", "projectsUsed": ["IGNUS A3D", "Aura"] },
+      { "name": "PyTorch", "projectsUsed": ["IGNUS A3D", "Aura"] },
+      { "name": "TensorFlow", "projectsUsed": ["IGNUS A3D"] },
+      { "name": "LangChain", "projectsUsed": ["Aura"] },
+      { "name": "Prompt Engineering", "projectsUsed": ["Aura", "AMDSF"] }
     ]
   },
   {
-    "category": "Tools",
+    "category": "Robotics and Autonomous Systems",
     "items": [
-      { "name": "VSCode", "level": "Expert", "projectsUsed": ["All Projects"] },
-      { "name": "Pycharm", "level": "Proficient", "projectsUsed": ["AI Projects"] },
-      { "name": "Git & GitHub", "level": "Expert", "projectsUsed": ["All Projects"] },
-      { "name": "Canva", "level": "Familiar", "projectsUsed": ["Design & Presentations"] },
-      { "name": "PowerBI", "level": "Familiar", "projectsUsed": ["Data Analysis"] },
-      { "name": "Jupyter Notebook", "level": "Proficient", "projectsUsed": ["ML Projects"] }
+      { "name": "ROS2", "projectsUsed": ["Autonomous Sand Excavation Rover"] },
+      { "name": "SLAM", "projectsUsed": ["Autonomous Sand Excavation Rover"] },
+      { "name": "Sensor Fusion", "projectsUsed": ["Autonomous Sand Excavation Rover"] },
+      { "name": "AprilTags", "projectsUsed": ["Autonomous Sand Excavation Rover"] },
+      { "name": "Navigation", "projectsUsed": ["Autonomous Sand Excavation Rover"] },
+      { "name": "Localization", "projectsUsed": ["Autonomous Sand Excavation Rover"] }
     ]
   },
   {
-    "category": "Hardware & Platforms",
+    "category": "Hardware and Platforms",
     "items": [
-      { "name": "NVIDIA Jetson Orin Nano", "level": "Proficient", "projectsUsed": ["Monocular Depth Estimation using Edge AI – Ignus A3D"] },
-      { "name": "NVIDIA Jetson Nano", "level": "Expert", "projectsUsed": ["Monocular Depth Estimation using Edge AI – Ignus A3D", "Autonomous Sand Excavation Rover – Exelerate XD"] },
-      { "name": "NVIDIA Jetson TX1", "level": "Familiar", "projectsUsed": ["Monocular Depth Estimation using Edge AI – Ignus A3D"] },
-      { "name": "ESP Boards", "level": "Proficient", "projectsUsed": ["Autonomous Sand Excavation Rover – Exelerate XD"] }
+      { "name": "NVIDIA Jetson Orin Nano", "projectsUsed": ["IGNUS A3D"] },
+      { "name": "Jetson TX1", "projectsUsed": ["IGNUS A3D"] },
+      { "name": "Jetson Nano", "projectsUsed": ["IGNUS A3D", "Autonomous Sand Excavation Rover"] },
+      { "name": "ESP32 / ESP Boards", "projectsUsed": ["Autonomous Sand Excavation Rover"] },
+      { "name": "Arduino", "projectsUsed": ["Hardware Prototyping"] }
+    ]
+  },
+  {
+    "category": "Development Tools",
+    "items": [
+      { "name": "Git", "projectsUsed": ["All Projects"] },
+      { "name": "GitHub", "projectsUsed": ["All Projects"] },
+      { "name": "VS Code", "projectsUsed": ["All Projects"] },
+      { "name": "PyCharm", "projectsUsed": ["AI & Backend Projects"] },
+      { "name": "Jupyter Notebook", "projectsUsed": ["ML & Research"] },
+      { "name": "Postman", "projectsUsed": ["FastAPI & REST APIs"] },
+      { "name": "Power BI", "projectsUsed": ["Data Visualization"] },
+      { "name": "Canva", "projectsUsed": ["Presentations & Design"] },
+      { "name": "Excel", "projectsUsed": ["Data Analysis"] },
+      { "name": "PowerPoint", "projectsUsed": ["Presentations"] }
     ]
   }
 ]

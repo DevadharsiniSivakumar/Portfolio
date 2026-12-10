@@ -1,37 +1,28 @@
 [
   {
-    "title": "Mastering DSA using C and C++",
-    "issuer": "Udemy",
-    "year": "2025",
-    "credentialId": "UDEMY-DSA-992",
-    "link": "https://www.udemy.com/certificate/UC-0ae4451a-0d99-409a-8194-902a0ec5d52c/"
+    "title": "AWS Certified AI Practitioner",
+    "issuer": "Amazon Web Services (AWS)",
+    "year": "2026",
+    "link": "https://cp.certmetrics.com/amazon/en/public/verify/credential/423e5125a3f5402b94fe1609d0d835b1"
   },
   {
-    "title": "Machine learning with Python",
+    "title": "Prompt Engineering Mastery Course",
+    "issuer": "Udemy",
+    "year": "2026"
+  },
+  {
+    "title": "Mastering DSA using C and C++",
+    "issuer": "Udemy",
+    "year": "2025"
+  },
+  {
+    "title": "Machine Learning with Python",
     "issuer": "IBM",
-    "year": "2025",
-    "credentialId": "IBM-ML-PY-883",
-    "link": "https://coursera.org/share/bfa78dc7c9ea518cf48d44b7e2949829"
+    "year": "2025"
   },
   {
     "title": "Crash Course on Python",
     "issuer": "Google",
-    "year": "2024",
-    "credentialId": "GOOGLE-PY-102",
-    "link": "https://coursera.org/share/d67dd3c13d247155260d3d4bf5e11d5d"
-  },
-  {
-    "title": "C Programming",
-    "issuer": "Infosys",
-    "year": "2024",
-    "credentialId": "INFOSYS-C-2210",
-    "link": "https://drive.google.com/file/d/1aheHdaLn-Gt0aoWLFztPbnwxf2_-crdi/view?usp=sharing"
-  },
-  {
-    "title": "Spoken Tutorial CPP Training",
-    "issuer": "IIT-BOMBAY",
-    "year": "2024",
-    "credentialId": "IITB-CPP-098",
-    "link": "https://drive.google.com/file/d/1W8DYcTIhhI4qSlJmGdsrpNNBcxvJXUbz/view?usp=sharing"
+    "year": "2024"
   }
 ]

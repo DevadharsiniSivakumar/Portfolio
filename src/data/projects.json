@@ -1,5 +1,55 @@
 [
   {
+    "id": "amdsf",
+    "title": "AMDSF – Agentic Multi-Domain Space Mission Decision Support Framework",
+    "image": "",
+    "description": "Developed a web-based multi-agent space mission decision-support framework that integrates orbital debris assessment, space weather monitoring, mission feasibility evaluation and satellite coverage analysis through a common mission profile and central orchestrator. The framework combines domain-specific agents to evaluate mission conditions, identify potential conflicts and generate unified, traceable mission recommendations.",
+    "longDescription": "Developed a web-based multi-agent space mission decision-support framework (2026) that integrates orbital debris assessment, space weather monitoring, mission feasibility evaluation, and satellite coverage analysis through a common mission profile and central orchestrator. The framework is a decision-support prototype using existing methodologies, domain-specific agents, and rule-based orchestration, applied to a simulated China Earth Observation Mission.",
+    "problemStatement": "Space mission planning requires simultaneous evaluation of orbital debris, space weather, vehicle/payload/budget feasibility, and satellite coverage. Evaluating these domains in isolation leads to fragmented insights and missed cross-domain conflicts.",
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "React",
+      "SGP4",
+      "Astropy",
+      "KD-Tree",
+      "PostgreSQL",
+      "REST APIs",
+      "Rule-Based AI",
+      "Multi-Agent Architecture"
+    ],
+    "workflow": [
+      "Space Debris Agent: Collects Two-Line Element (TLE) orbital data, uses SGP4 for orbit propagation and Astropy for coordinate transformations, applies KD-Tree-based spatial filtering, and evaluates potential close approaches using closest-approach analysis.",
+      "Space Weather Agent: Collects space weather information from external data sources, evaluates relevant environmental indicators, and provides mission-safety insights based on weather conditions.",
+      "Mission Feasibility Agent: Evaluates mission feasibility considering spacecraft/vehicle configuration, payload, orbit, and budget constraints, and identifies potential conflicts between mission requirements.",
+      "Satellite Coverage Agent: Provides initial satellite coverage estimates and evaluates coverage-related mission considerations.",
+      "Central Orchestrator: Maintains a common mission profile, coordinates the four specialized agents, consolidates their outputs, and generates unified, traceable mission recommendations."
+    ],
+    "challenges": [
+      "Integrating heterogeneous outputs from four distinct space-mission domains into a single common mission profile.",
+      "Ensuring fast spatial filtering across large TLE orbital catalogs without claiming operational collision-probability prediction.",
+      "Maintaining clear traceability of rule-based findings and prototype limitations."
+    ],
+    "solutions": [
+      "Designed a central rule-based orchestrator that normalizes domain outputs against a shared mission context.",
+      "Used SGP4 propagation with Astropy coordinate transformations and KD-Tree spatial indexing for efficient closest-approach filtering.",
+      "Added backend unit tests covering orbital propagation, spatial filtering, and encounter filtering, and applied the prototype to a simulated China Earth Observation Mission."
+    ],
+    "impact": "Demonstrated unified, traceable multi-domain mission recommendations in a simulated China Earth Observation Mission. Note: AMDSF is a decision-support prototype using existing methodologies and rule-based orchestration—it does not perform operational collision-probability prediction, implement new orbital propagation algorithms, or use advanced machine-learning forecasting.",
+    "liveDemo": "https://cp.certmetrics.com/amazon/en/public/verify/credential/423e5125a3f5402b94fe1609d0d835b1",
+    "github": "https://github.com/DevadharsiniSivakumar/AMDSF",
+    "caseStudy": "/projects/amdsf",
+    "gallery": [],
+    "videoDemo": "",
+    "results": "Backend tests verify core functionality including orbital propagation, spatial filtering, and encounter filtering. The framework successfully consolidates findings from all four domain agents into a single traceable mission overview.",
+    "futureScope": [
+      "Incorporating higher-fidelity orbital propagation and conjunction assessment models.",
+      "Expanding external space weather data feeds and automated alert thresholds.",
+      "Adding interactive 3D orbit and coverage visualization in the React frontend."
+    ],
+    "featured": true
+  },
+  {
     "id": "aura",
     "title": "Aura – AI Beauty Concierge Platform",
     "image": "/images/aura_app.png",

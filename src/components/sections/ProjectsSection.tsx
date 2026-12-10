@@ -42,14 +42,27 @@ export const ProjectsSection: React.FC = () => {
                     isEven ? "lg:order-1" : "lg:order-2"
                   }`}
                 >
-                  <Image
-                    src={project.image}
-                    alt={project.title}
-                    fill
-                    className="object-cover transition-transform duration-700 group-hover:scale-102"
-                    sizes="(max-width: 1024px) 100vw, 540px"
-                  />
-                  <div className="absolute inset-0 bg-black/5 dark:bg-black/15 group-hover:opacity-0 transition-opacity duration-300" />
+                  {project.image ? (
+                    <>
+                      <Image
+                        src={project.image}
+                        alt={project.title}
+                        fill
+                        className="object-cover transition-transform duration-700 group-hover:scale-102"
+                        sizes="(max-width: 1024px) 100vw, 540px"
+                      />
+                      <div className="absolute inset-0 bg-black/5 dark:bg-black/15 group-hover:opacity-0 transition-opacity duration-300" />
+                    </>
+                  ) : (
+                    <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-pill-bg/50">
+                      <span className="font-sora font-bold text-lg text-text-primary mb-2">
+                        {project.title}
+                      </span>
+                      <span className="text-xs font-medium text-text-secondary">
+                        Project visuals coming soon
+                      </span>
+                    </div>
+                  )}
                 </div>
 
                 {/* Content side */}

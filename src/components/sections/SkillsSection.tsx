@@ -8,7 +8,6 @@ import { motion, AnimatePresence } from "framer-motion";
 export const SkillsSection: React.FC = () => {
   const [hoveredSkill, setHoveredSkill] = useState<{
     name: string;
-    level: string;
     projects: string[];
   } | null>(null);
 
@@ -48,7 +47,6 @@ export const SkillsSection: React.FC = () => {
                         onMouseEnter={() =>
                           setHoveredSkill({
                             name: skill.name,
-                            level: skill.level,
                             projects: skill.projectsUsed,
                           })
                         }
@@ -83,8 +81,8 @@ export const SkillsSection: React.FC = () => {
                 className="flex flex-col md:flex-row items-center gap-4 md:gap-8 text-left"
               >
                 <div>
-                  <div className="text-xs uppercase font-extrabold text-accent tracking-wider">Skill Level</div>
-                  <div className="text-base font-sora font-bold text-text-primary mt-0.5">{hoveredSkill.name} • {hoveredSkill.level}</div>
+                  <div className="text-xs uppercase font-extrabold text-accent tracking-wider">Selected Skill</div>
+                  <div className="text-base font-sora font-bold text-text-primary mt-0.5">{hoveredSkill.name}</div>
                 </div>
                 
                 <div className="hidden md:block w-px h-8 bg-card-border" />

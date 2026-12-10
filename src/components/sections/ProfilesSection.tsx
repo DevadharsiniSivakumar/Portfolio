@@ -12,9 +12,8 @@ export const ProfilesSection: React.FC = () => {
       url: resumeData.leetcode,
       color: "from-orange-500/10 to-yellow-600/10 border-orange-500/20 text-orange-500",
       stats: [
-        { label: "Rating", value: resumeData.leetcodeStats.rating },
-        { label: "Solved", value: `${resumeData.leetcodeStats.solved}+` },
-        { label: "Rank", value: resumeData.leetcodeStats.badge },
+        { label: "Problems Solved", value: resumeData.leetcodeStats.solved },
+        { label: "Max Rating", value: resumeData.leetcodeStats.rating },
       ],
       icon: <Code size={22} className="text-orange-500" />,
     },
@@ -23,33 +22,30 @@ export const ProfilesSection: React.FC = () => {
       url: resumeData.codechef,
       color: "from-amber-600/10 to-amber-800/10 border-amber-600/20 text-amber-600",
       stats: [
-        { label: "Rating", value: resumeData.codechefStats.rating },
-        { label: "Solved", value: `${resumeData.codechefStats.solved}+` },
-        { label: "Stars", value: resumeData.codechefStats.badge },
+        { label: "Problems Solved", value: resumeData.codechefStats.solved },
+        { label: "Badge", value: resumeData.codechefStats.badge },
       ],
       icon: <Star size={22} className="text-amber-500" />,
-    },
-    {
-      name: "Skillrack",
-      url: resumeData.skillrack,
-      color: "from-blue-600/10 to-sky-700/10 border-blue-600/20 text-blue-500",
-      stats: [
-        { label: "Solved", value: `${resumeData.skillrackStats.solved}+` },
-        { label: "Profile Rank", value: `#${resumeData.skillrackStats.rank}` },
-        { label: "Language", value: "C++ / Python" },
-      ],
-      icon: <Trophy size={22} className="text-blue-500" />,
     },
     {
       name: "HackerRank",
       url: resumeData.hackerrank,
       color: "from-green-600/10 to-emerald-700/10 border-green-600/20 text-green-500",
       stats: [
-        { label: "Solved", value: `${resumeData.hackerrankStats.solved}+` },
-        { label: "Badge", value: "5 Star" },
-        { label: "Domain", value: "Problem Solving" },
+        { label: "Java", value: "4-Star" },
+        { label: "Python", value: "3-Star" },
+        { label: "C", value: "3-Star" },
       ],
       icon: <Trophy size={22} className="text-green-500" />,
+    },
+    {
+      name: "SkillRack",
+      url: resumeData.skillrack,
+      color: "from-blue-600/10 to-sky-700/10 border-blue-600/20 text-blue-500",
+      stats: [
+        { label: "Problems Solved", value: resumeData.skillrackStats.solved },
+      ],
+      icon: <Trophy size={22} className="text-blue-500" />,
     },
   ];
 

@@ -92,20 +92,24 @@ export const AchievementsSection: React.FC = () => {
                       {cert.title}
                     </h3>
                     <p className="text-[11px] text-text-secondary mt-1 font-semibold">{cert.issuer}</p>
-                    <code className="inline-block text-[10px] bg-pill-bg text-text-secondary px-1.5 py-0.5 rounded border border-pill-border mt-3 font-mono">
-                      ID: {cert.credentialId}
-                    </code>
+                    {"credentialId" in cert && typeof cert.credentialId === "string" && cert.credentialId && (
+                      <code className="inline-block text-[10px] bg-pill-bg text-text-secondary px-1.5 py-0.5 rounded border border-pill-border mt-3 font-mono">
+                        ID: {cert.credentialId}
+                      </code>
+                    )}
                   </div>
 
-                  <a
-                    href={cert.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-5 flex items-center justify-center gap-1 w-full py-1.5 bg-pill-bg border border-pill-border hover:bg-accent hover:text-white hover:border-accent text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all cursor-pointer"
-                  >
-                    <span>Verify Link</span>
-                    <ArrowUpRight size={10} />
-                  </a>
+                  {"link" in cert && typeof cert.link === "string" && cert.link && (
+                    <a
+                      href={cert.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-5 flex items-center justify-center gap-1 w-full py-1.5 bg-pill-bg border border-pill-border hover:bg-accent hover:text-white hover:border-accent text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all cursor-pointer"
+                    >
+                      <span>Verify Certificate</span>
+                      <ArrowUpRight size={10} />
+                    </a>
+                  )}
                 </motion.div>
               ))}
             </div>

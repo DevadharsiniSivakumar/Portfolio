@@ -1,30 +1,37 @@
 [
   {
-    "title": "CAT Autonomy Challenge 2026 SHAASTRA",
+    "title": "SIH 2026 – Nominated for Finals",
+    "rank": "Top 50 among 320 teams",
+    "year": "2026",
+    "description": "Nominated for the Smart India Hackathon (SIH) 2026 finals, ranking in the Top 50 out of 320 competing teams.",
+    "icon": "Trophy"
+  },
+  {
+    "title": "CAT Autonomy Challenge 2026 – Shaastra",
     "rank": "Finalist (Top 11)",
     "year": "2026",
-    "description": "Selected as one of the top 11 teams nationally in a premium autonomous vehicle navigation and mapping challenge held at IIT Madras.",
+    "description": "Selected as a national finalist (Top 11) in the CAT Autonomy Challenge at Shaastra 2026, IIT Madras.",
     "icon": "Trophy"
   },
   {
     "title": "Caterpillar's Tech-a-thon '25",
-    "rank": "Top 10 (out of 2252+ teams)",
+    "rank": "Top 10 among 2,252+ teams",
     "year": "2025",
-    "description": "Constructed and deployed an edge-intelligent machinery inspection algorithm, ranking in the top 10 out of more than 2,000 competing groups.",
+    "description": "Ranked in the Top 10 out of more than 2,252 competing teams at Caterpillar's Tech-a-thon '25.",
     "icon": "Award"
   },
   {
-    "title": "Freshathon at Sri Eshwar College of Engineering",
-    "rank": "3rd Place",
+    "title": "Freshathon – Sri Eshwar College of Engineering",
+    "rank": "Secured Third Place",
     "year": "2025",
-    "description": "Pitched and programmed a smart assistive tool for student optimization in under 24 hours, securing third place.",
+    "description": "Secured Third Place in Freshathon at Sri Eshwar College of Engineering.",
     "icon": "Medal"
   },
   {
-    "title": "Creatathon at Sri Eshwar College of Engineering",
-    "rank": "2nd Place",
+    "title": "Creatathon – Sri Eshwar College of Engineering",
+    "rank": "Secured Second Place",
     "year": "2024",
-    "description": "Developed and animated an interactive learning mechanism for coding principles, achieving second place.",
+    "description": "Secured Second Place in Creatathon at Sri Eshwar College of Engineering.",
     "icon": "Zap"
   }
 ]

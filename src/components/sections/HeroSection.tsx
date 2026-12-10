@@ -16,16 +16,6 @@ export const HeroSection: React.FC = () => {
       <div className="max-w-6xl mx-auto px-4 md:px-8 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center z-10">
         {/* Left Side: Content */}
         <div className="lg:col-span-7 flex flex-col items-start text-left">
-          <motion.div
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4, delay: 0.1 }}
-            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pill-bg border border-pill-border text-xs font-semibold text-accent mb-6 tracking-wide uppercase select-none"
-          >
-            <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
-            <span>Open to AI & Robotics Roles</span>
-          </motion.div>
-
           <motion.h1
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
@@ -46,9 +36,7 @@ export const HeroSection: React.FC = () => {
           >
             <span>AI Engineer</span>
             <span className="text-text-secondary/40">•</span>
-            <span>Robotics Enthusiast</span>
-            <span className="text-text-secondary/40">•</span>
-            <span>Full Stack Developer</span>
+            <span>Robotics &amp; Autonomous Systems</span>
             <span className="text-text-secondary/40">•</span>
             <span>Competitive Programmer</span>
           </motion.div>
@@ -83,7 +71,7 @@ export const HeroSection: React.FC = () => {
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 px-6 py-3.5 bg-pill-bg border border-pill-border hover:bg-card-bg text-text-primary font-semibold rounded-xl transition-all text-sm cursor-pointer"
             >
-              <span>Download Resume</span>
+              <span>View Resume</span>
               <Download size={16} />
             </a>
           </motion.div>

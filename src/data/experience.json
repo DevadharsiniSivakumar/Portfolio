@@ -1,47 +1,29 @@
 [
   {
-    "id": "cp-milestone",
-    "title": "Stellar Algorithms & Problem Solving",
-    "subtitle": "LeetCode, Skillrack, & CodeChef Starters",
+    "id": "2024-engineering-journey",
+    "title": "Beginning of Engineering Journey",
+    "subtitle": "Sri Eshwar College of Engineering",
     "date": "2024",
-    "description": "Solidified programming foundations. Solved over 1,200 problems on Skillrack and 300+ on LeetCode. Achieved CodeChef 4-Star status and Bronze problem solver credentials.",
+    "description": "Started B.E. Computer Science and Engineering at Sri Eshwar College of Engineering. Secured second place in Creatathon at Sri Eshwar College of Engineering and began building a strong foundation in programming and problem-solving.",
     "category": "programming",
     "icon": "Terminal"
   },
   {
-    "id": "ai-milestone",
-    "title": "Machine Learning Specialization & Certifications",
-    "subtitle": "IBM & Google Pathways",
-    "date": "2024 - 2025",
-    "description": "Deep dived into deep learning concepts. Earned credentials from Google and IBM. Programmed models using PyTorch and TensorFlow for complex object tracking and computer vision pipelines.",
+    "id": "2025-ai-development-innovation",
+    "title": "AI, Development and Innovation",
+    "subtitle": "Edge AI, Computer Vision & National Hackathons",
+    "date": "2025",
+    "description": "Secured a place in the Top 10 at Caterpillar's Tech-a-thon '25 among 2,252+ teams and third place in Freshathon at Sri Eshwar College of Engineering. Developed IGNUS A3D, a monocular depth estimation and Edge AI project, while continuing to build skills in machine learning, computer vision, and programming.",
     "category": "ai",
     "icon": "Cpu"
   },
   {
-    "id": "depth-milestone",
-    "title": "Monocular Depth Estimation Launch",
-    "subtitle": "Deploying Ignus A3D on Jetson Edge Devices",
-    "date": "2025",
-    "description": "Constructed Ignus A3D using the MiDaS DPT-Hybrid framework. Integrated YOLOv8 object detection, Deep SORT tracking, and dynamic multilingual voice warnings (English/Tamil) via Edge TTS.",
-    "category": "ai",
-    "icon": "Zap"
-  },
-  {
-    "id": "rover-milestone",
-    "title": "Autonomous Excavation Rover Engineering",
-    "subtitle": "ROS2 Humble & OAK-D Lite Kinematics",
+    "id": "2026-robotics-agentic-ai",
+    "title": "Robotics, Autonomous Systems and Agentic AI",
+    "subtitle": "Autonomous Rovers, Multi-Agent Systems & SIH Finals",
     "date": "2026",
-    "description": "Engineered Exelerate XD, a physical autonomous sand excavator. Integrated RTAB-Map SLAM for real-time 3D localization, AprilTags for visual markers, and custom velocity-driven motor actuation.",
+    "description": "Became a finalist (Top 11) in the CAT Autonomy Challenge at Shaastra 2026, working on an autonomous sand excavation rover using ROS2, RTAB-Map SLAM, and AprilTags. Developed Aura (AI Beauty Concierge Platform) and AMDSF (Agentic Multi-Domain Space Mission Decision Support Framework). Nominated for SIH 2026 finals (Top 50 among 320 teams).",
     "category": "robotics",
     "icon": "Compass"
-  },
-  {
-    "id": "hackathon-streak",
-    "title": "National Hackathons & Autonomy Finals",
-    "subtitle": "CAT Autonomy Challenge & Caterpillar Tech-a-thon",
-    "date": "2025 - 2026",
-    "description": "Placed in the Top 11 nationally at Shaastra CAT Autonomy Challenge (IIT Madras). Ranked Top 10 out of 2,250+ teams in Caterpillar's Tech-a-thon and secured second place at SECE Creatathon.",
-    "category": "hackathons",
-    "icon": "Trophy"
   }
 ]

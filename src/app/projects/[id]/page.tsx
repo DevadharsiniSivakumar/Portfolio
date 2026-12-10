@@ -12,6 +12,7 @@ interface PageProps {
 
 export async function generateStaticParams() {
   return [
+    { id: "amdsf" },
     { id: "aura" },
     { id: "rover" },
     { id: "ignus-a3d" }
@@ -101,6 +102,34 @@ const renderArchitectureDiagram = (id: string) => {
             <span className="text-[9px] font-bold text-accent tracking-widest uppercase">Acceleration</span>
             <span className="text-xs font-bold text-text-primary mt-1">TensorRT Engine</span>
             <span className="text-[9px] text-text-secondary mt-1">INT8 Drone Autopilot</span>
+          </div>
+        </div>
+      );
+    case "amdsf":
+      return (
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4 p-6 rounded-2xl bg-pill-bg border border-pill-border">
+          <div className="flex flex-col items-center p-4 rounded-xl bg-card-bg border border-card-border w-full md:w-40 text-center shadow-sm">
+            <span className="text-[9px] font-bold text-accent tracking-widest uppercase">Context</span>
+            <span className="text-xs font-bold text-text-primary mt-1">Mission Profile</span>
+            <span className="text-[9px] text-text-secondary mt-1">Orbit, vehicle &amp; budget</span>
+          </div>
+          <div className="text-accent text-xs font-bold rotate-90 md:rotate-0">→</div>
+          <div className="flex flex-col items-center p-4 rounded-xl bg-card-bg border border-card-border w-full md:w-44 text-center shadow-sm">
+            <span className="text-[9px] font-bold text-accent tracking-widest uppercase">4 Domain Agents</span>
+            <span className="text-xs font-bold text-text-primary mt-1">Debris, Weather, Feasibility, Coverage</span>
+            <span className="text-[9px] text-text-secondary mt-1">SGP4, Astropy, KD-Tree</span>
+          </div>
+          <div className="text-accent text-xs font-bold rotate-90 md:rotate-0">→</div>
+          <div className="flex flex-col items-center p-4 rounded-xl bg-card-bg border border-card-border w-full md:w-40 text-center shadow-sm">
+            <span className="text-[9px] font-bold text-accent tracking-widest uppercase">Orchestrator</span>
+            <span className="text-xs font-bold text-text-primary mt-1">Rule-Based AI</span>
+            <span className="text-[9px] text-text-secondary mt-1">Conflict &amp; safety checks</span>
+          </div>
+          <div className="text-accent text-xs font-bold rotate-90 md:rotate-0">→</div>
+          <div className="flex flex-col items-center p-4 rounded-xl bg-card-bg border border-card-border w-full md:w-40 text-center shadow-sm">
+            <span className="text-[9px] font-bold text-accent tracking-widest uppercase">Output</span>
+            <span className="text-xs font-bold text-text-primary mt-1">Unified Report</span>
+            <span className="text-[9px] text-text-secondary mt-1">Traceable recommendations</span>
           </div>
         </div>
       );
