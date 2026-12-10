@@ -36,6 +36,8 @@ export const HeroSection: React.FC = () => {
           >
             <span>AI Engineer</span>
             <span className="text-text-secondary/40">•</span>
+            <span>AWS Certified AI Practitioner</span>
+            <span className="text-text-secondary/40">•</span>
             <span>Robotics &amp; Autonomous Systems</span>
             <span className="text-text-secondary/40">•</span>
             <span>Competitive Programmer</span>
