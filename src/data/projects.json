@@ -2,7 +2,7 @@
   {
     "id": "amdsf",
     "title": "AMDSF – Agentic Multi-Domain Space Mission Decision Support Framework",
-    "image": "",
+    "image": "/images/amdsf_dashboard.jpg",
     "description": "Developed a web-based multi-agent space mission decision-support framework that integrates orbital debris assessment, space weather monitoring, mission feasibility evaluation and satellite coverage analysis through a common mission profile and central orchestrator. The framework combines domain-specific agents to evaluate mission conditions, identify potential conflicts and generate unified, traceable mission recommendations.",
     "longDescription": "Developed a web-based multi-agent space mission decision-support framework (2026) that integrates orbital debris assessment, space weather monitoring, mission feasibility evaluation, and satellite coverage analysis through a common mission profile and central orchestrator. The framework is a decision-support prototype using existing methodologies, domain-specific agents, and rule-based orchestration, applied to a simulated China Earth Observation Mission.",
     "problemStatement": "Space mission planning requires simultaneous evaluation of orbital debris, space weather, vehicle/payload/budget feasibility, and satellite coverage. Evaluating these domains in isolation leads to fragmented insights and missed cross-domain conflicts.",
@@ -39,7 +39,11 @@
     "liveDemo": "https://cp.certmetrics.com/amazon/en/public/verify/credential/423e5125a3f5402b94fe1609d0d835b1",
     "github": "https://github.com/DevadharsiniSivakumar/AMDSF",
     "caseStudy": "/projects/amdsf",
-    "gallery": [],
+    "gallery": [
+      "/images/amdsf_dashboard.jpg",
+      "/images/amdsf_architecture.jpg",
+      "/images/amdsf_paper.jpg"
+    ],
     "videoDemo": "",
     "results": "Backend tests verify core functionality including orbital propagation, spatial filtering, and encounter filtering. The framework successfully consolidates findings from all four domain agents into a single traceable mission overview.",
     "futureScope": [
