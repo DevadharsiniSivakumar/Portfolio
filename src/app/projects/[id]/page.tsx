@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import projectsData from "@/data/projects.json";
 import { ArrowLeft, ExternalLink, Cpu, Compass, Terminal, ShieldAlert, Award, Play } from "lucide-react";
 import { GithubIcon } from "@/components/Icons";
+import { ProjectImageCarousel } from "@/components/ProjectImageCarousel";
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -176,16 +177,16 @@ export default async function ProjectDetailPage({ params }: PageProps) {
             ))}
           </div>
 
-          <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border border-card-border bg-card-bg shadow-sm">
-            <Image
-              src={project.image}
-              alt={project.title}
-              fill
-              className="object-cover"
-              sizes="100vw"
-              priority
-            />
-          </div>
+          <ProjectImageCarousel
+            images={
+              project.gallery && project.gallery.length > 0
+                ? project.gallery
+                : project.image
+                ? [project.image]
+                : []
+            }
+            title={project.title}
+          />
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 mb-16">
