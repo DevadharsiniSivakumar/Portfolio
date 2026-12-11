@@ -1,0 +1,52 @@
+{
+  "patent": {
+    "title": "Ignus A3D - Real Time Monocular Depth Estimation and Obstacle Detection System with Voice alerts and Path Tracking for ADAS Applications",
+    "applicationNumber": "202641115364",
+    "publicationNumber": "40/2026",
+    "status": "Published Patent Application",
+    "filedDate": "24-Sep-2026",
+    "publishedDate": "2-Oct-2026",
+    "department": "ECE",
+    "applicant": "Sri Eshwar College of Engineering",
+    "inventors": [
+      "Dr. S. Saranya",
+      "Ms. Devadharsini Sivakumar",
+      "Mr. A.S. Ajendra"
+    ],
+    "description": "A published patent application for a real-time monocular depth estimation and obstacle detection system designed for Advanced Driver Assistance Systems (ADAS). The system addresses spatial awareness and collision-avoidance challenges using monocular vision, combining real-time depth estimation, obstacle detection, voice alerts, and path tracking.",
+    "image": "/images/patent_ipr_listing.png",
+    "imageAlt": "Sri Eshwar College of Engineering Patent IPR Listing showing Published Patent Application No. 202641115364 for Ignus A3D"
+  },
+  "paper": {
+    "title": "AMDSF: An Agentic Multi-Domain Space Mission Decision Support Framework",
+    "authors": "Dhivya V, Saradha S, Dhanushya T, and Devadharsini S",
+    "conference": "9th EAI International Conference on Big Data Innovation for Sustainable Cognitive Computing (EAI BDCC 2026)",
+    "conferenceDates": "03–04 December 2026",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "certificateNumber": "BDCC/2026/CERT/008",
+    "summary": "A web-based multi-agent decision-support prototype for preliminary space mission planning. AMDSF integrates four domain-specific agents through a shared mission profile and a central rule-based orchestrator to provide unified, traceable mission recommendations, demonstrated on a simulated China Earth Observation Mission.",
+    "agents": [
+      {
+        "name": "Space Debris Agent",
+        "detail": "Uses CelesTrak TLE data, SGP4 orbit propagation, Astropy coordinate transformations, KD-tree spatial filtering, and closest-approach (TCA) screening."
+      },
+      {
+        "name": "Space Weather Agent",
+        "detail": "Evaluates planetary Kp index, solar flux, and CME event indicators from NOAA SWPC and NASA DONKI using threshold-based rules."
+      },
+      {
+        "name": "Mission Feasibility Agent",
+        "detail": "Checks mission viability against launch vehicle, payload, orbital parameters, and lifecycle budget constraints."
+      },
+      {
+        "name": "Satellite Coverage Agent",
+        "detail": "Estimates target-region access, coverage percentage, coverage gaps, population reach, and mean revisit time."
+      }
+    ],
+    "previewImage": "/images/amdsf_paper.jpg",
+    "previewImageAlt": "First page preview of AMDSF: An Agentic Multi-Domain Space Mission Decision Support Framework research paper",
+    "pdfUrl": "/papers/amdsf-paper.pdf",
+    "certificateImage": "/images/BDCC_certificate.jpg",
+    "certificateImageAlt": "EAI BDCC 2026 Presentation Certificate (C.No. BDCC/2026/CERT/008) awarded to Devadharsini S for AMDSF"
+  }
+}

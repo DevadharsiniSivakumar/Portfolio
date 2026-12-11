@@ -14,6 +14,7 @@ export const Header: React.FC = () => {
   const navLinks = [
     { label: "About", href: "/#about" },
     { label: "Projects", href: "/#projects" },
+    { label: "Research", href: "/#research" },
     { label: "Journey", href: "/#experience" },
     { label: "Skills", href: "/#skills" },
     { label: "Contact", href: "/#contact" },
