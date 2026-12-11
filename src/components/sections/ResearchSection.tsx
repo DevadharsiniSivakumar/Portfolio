@@ -54,17 +54,17 @@ export const ResearchSection: React.FC = () => {
           </p>
         </div>
 
-        {/* Two Balanced Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        {/* Two Stacked Cards: Content Left, Media Right */}
+        <div className="flex flex-col gap-8">
           {/* Patent Application Card */}
           <motion.article
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.4 }}
-            className="lg:col-span-5 p-6 md:p-7 rounded-2xl bg-card-bg border border-card-border/60 shadow-sm flex flex-col justify-between hover:border-accent/40 transition-colors duration-300"
+            className="p-6 md:p-8 rounded-2xl bg-card-bg border border-card-border/60 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center hover:border-accent/40 transition-colors duration-300"
           >
-            <div>
+            <div className="lg:col-span-7">
               {/* Card Header */}
               <div className="flex items-center justify-between gap-3 mb-4">
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-accent bg-accent/10 border border-accent/20 px-2.5 py-1 rounded-md">
@@ -119,8 +119,8 @@ export const ResearchSection: React.FC = () => {
               </div>
             </div>
 
-            {/* Clickable Patent Document Image */}
-            <div className="mt-6">
+            {/* Clickable Patent Document Image (Right) */}
+            <div className="lg:col-span-5">
               <button
                 type="button"
                 onClick={() =>
@@ -137,7 +137,7 @@ export const ResearchSection: React.FC = () => {
                   src={patent.image}
                   alt={patent.imageAlt}
                   loading="lazy"
-                  className="w-full h-48 object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]"
+                  className="w-full h-64 lg:h-72 object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]"
                 />
                 <div className="px-3 py-2 bg-card-bg/95 border-t border-card-border/50 flex items-center justify-between text-xs text-text-secondary">
                   <span className="truncate font-medium">
@@ -158,9 +158,9 @@ export const ResearchSection: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.4, delay: 0.08 }}
-            className="lg:col-span-7 p-6 md:p-7 rounded-2xl bg-card-bg border border-card-border/60 shadow-sm flex flex-col justify-between hover:border-accent/40 transition-colors duration-300"
+            className="p-6 md:p-8 rounded-2xl bg-card-bg border border-card-border/60 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center hover:border-accent/40 transition-colors duration-300"
           >
-            <div>
+            <div className="lg:col-span-7">
               {/* Card Header */}
               <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-accent bg-accent/10 border border-accent/20 px-2.5 py-1 rounded-md">
@@ -203,8 +203,8 @@ export const ResearchSection: React.FC = () => {
               </div>
             </div>
 
-            {/* Cohesive Preview: Paper Document + BDCC Certificate */}
-            <div className="mt-6 pt-5 border-t border-card-border/40 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {/* Cohesive Preview: Paper Document + BDCC Certificate (Right) */}
+            <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-4">
               {/* Left: Paper Document Preview */}
               <div className="flex flex-col justify-between rounded-xl border border-card-border/60 bg-bg-primary/40 overflow-hidden">
                 <button
