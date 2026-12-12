@@ -16,6 +16,25 @@ export const HeroSection: React.FC = () => {
       <div className="max-w-6xl mx-auto px-4 md:px-8 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center z-10">
         {/* Left Side: Content */}
         <div className="lg:col-span-7 flex flex-col items-start text-left">
+          <motion.a
+            href="https://cp.certmetrics.com/amazon/en/public/verify/credential/423e5125a3f5402b94fe1609d0d835b1"
+            target="_blank"
+            rel="noopener noreferrer"
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.4, delay: 0.1 }}
+            className="inline-flex items-center gap-2.5 px-3 py-1.5 mb-5 rounded-full bg-card-bg border border-card-border/70 hover:border-accent/50 shadow-sm transition-colors"
+          >
+            <img
+              src="/images/aws_badge.png"
+              alt="AWS Certified AI Practitioner badge"
+              className="w-6 h-6 object-contain shrink-0"
+            />
+            <span className="text-xs font-semibold text-text-primary">
+              AWS Certified AI Practitioner
+            </span>
+          </motion.a>
+
           <motion.h1
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}

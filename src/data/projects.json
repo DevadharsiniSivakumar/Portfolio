@@ -148,7 +148,7 @@
   {
     "id": "ignus-a3d",
     "title": "Monocular Depth Estimation using Edge AI – Ignus A3D",
-    "image": "/images/depth_estimation.png",
+    "image": "/images/mono_1.png",
     "description": "Built a real-time Monocular Depth Estimation system using MiDaS (DPT-Hybrid) to predict depth, integrated with YOLOv8, Deep SORT, and multilingual voice alerts.",
     "longDescription": "Built a real-time Monocular Depth Estimation system using MiDaS (DPT-Hybrid) model to predict depth from a single RGB image. Integrated with YOLOv8 for object detection and Deep SORT for object tracking. Implemented multilingual voice alerts using Edge TTS, providing obstacle awareness in English and Tamil. Optimized the system for real-time performance on Jetson hardware, targeting smart vehicle assistance.",
     "problemStatement": "Traditional depth perception systems rely on stereo cameras or LiDARs, which introduce weight, bulk, high cost, and severe power drain, making them impractical for lightweight micro-UAVs (Unmanned Aerial Vehicles) needing rapid obstacle avoidance.",
@@ -176,7 +176,10 @@
     "liveDemo": "",
     "github": "https://github.com/DevadharsiniSivakumar/monoculardepth.git",
     "caseStudy": "/projects/ignus-a3d",
-    "gallery": ["/images/depth_estimation.png"],
+    "gallery": [
+      "/images/mono_1.png",
+      "/images/mono_2.jpeg"
+    ],
     "videoDemo": "https://drive.google.com/file/d/1KzOwnYDkDCNmG7__xHFtE9Gn6q04s6ru/preview",
     "results": "Delivered a lightweight model suitable for small quadcopters, proving that single-camera setups can safely navigate obstacles without needing high-payload sensors.",
     "futureScope": [

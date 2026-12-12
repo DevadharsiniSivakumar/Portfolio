@@ -31,7 +31,8 @@
     "icon": "Award",
     "images": [
       "/images/cat_tech_ach_1.jpg",
-      "/images/cat_tech_ach_2.jpeg"
+      "/images/cat_tech_ach_2.jpg",
+      "/images/cat_tech_ach_3.jpeg"
     ]
   },
   {
@@ -46,10 +47,6 @@
     "rank": "Secured Second Place",
     "year": "2024",
     "description": "Secured Second Place in Creatathon at Sri Eshwar College of Engineering.",
-    "icon": "Zap",
-    "images": [
-      "/images/ct_1.png",
-      "/images/ct_2.jpeg"
-    ]
+    "icon": "Zap"
   }
 ]
