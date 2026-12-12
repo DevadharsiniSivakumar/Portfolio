@@ -10,26 +10,20 @@ export const AboutSection: React.FC = () => {
     {
       title: "Who I Am",
       icon: <User size={20} className="text-accent" />,
-      content: "A third-year engineering student at Sri Eshwar College of Engineering pursuing my Bachelors in Computer Science and Engineering. I combine analytical algorithmic thinking with hands-on execution to build intelligent physical products.",
-      className: "md:col-span-2",
+      content: "I am a Computer Science and Engineering student at Sri Eshwar College of Engineering focused on AI, machine learning, robotics, and full-stack software. I enjoy turning algorithmic ideas into reliable, real-world systems.",
+      className: "md:col-span-1",
     },
     {
-      title: "What I Love Building",
+      title: "What I Build",
       icon: <Code2 size={20} className="text-accent" />,
-      content: "I specialize in autonomous mobile machinery, edge AI systems, and responsive, data-driven web applications. I love bridging high-level neural networks with real-time hardware actuators.",
+      content: "My work spans autonomous mobile rovers, edge computer vision, and multi-agent decision-support web platforms—combining deep learning models with embedded hardware and clean interfaces.",
       className: "md:col-span-1",
     },
     {
-      title: "Current Interests",
+      title: "Research & Direction",
       icon: <Orbit size={20} className="text-accent" />,
-      content: "Active research in monocular depth estimation, LiDAR SLAM, cartographer point-cloud maps, real-time operating systems (RTOS), and lightweight compiler optimizations for Edge accelerators like TensorRT.",
+      content: "I am actively exploring monocular depth estimation, SLAM-based navigation, and multi-agent orchestration for complex engineering and robotics problem-solving.",
       className: "md:col-span-1",
-    },
-    {
-      title: "Future Goals",
-      icon: <Sparkles size={20} className="text-accent" />,
-      content: "Developing highly coordinated multi-agent robot systems that can navigate and perform cooperative tasks in hostile, unmapped environments like disaster response zones and extraplanetary terrains.",
-      className: "md:col-span-2",
     },
   ];
 

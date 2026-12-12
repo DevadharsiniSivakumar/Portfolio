@@ -1,11 +1,11 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
 import Link from "next/link";
 import projectsData from "@/data/projects.json";
 import { ArrowRight, ExternalLink, Play } from "lucide-react";
 import { GithubIcon } from "@/components/Icons";
+import { ProjectImageCarousel } from "@/components/ProjectImageCarousel";
 import { motion } from "framer-motion";
 
 export const ProjectsSection: React.FC = () => {
@@ -38,31 +38,34 @@ export const ProjectsSection: React.FC = () => {
               >
                 {/* Image side */}
                 <div
-                  className={`lg:col-span-6 w-full relative aspect-[16/10] rounded-2xl overflow-hidden border border-card-border shadow-sm group bg-card-bg ${
+                  className={`lg:col-span-6 w-full ${
                     isEven ? "lg:order-1" : "lg:order-2"
                   }`}
                 >
-                  {project.image ? (
-                    <>
-                      <Image
-                        src={project.image}
-                        alt={project.title}
-                        fill
-                        className="object-cover transition-transform duration-700 group-hover:scale-102"
-                        sizes="(max-width: 1024px) 100vw, 540px"
+                  {(() => {
+                    const images =
+                      project.gallery && project.gallery.length > 0
+                        ? project.gallery
+                        : project.image
+                        ? [project.image]
+                        : [];
+                    return images.length > 0 ? (
+                      <ProjectImageCarousel
+                        images={images}
+                        title={project.title}
+                        aspectClass="aspect-[16/10]"
                       />
-                      <div className="absolute inset-0 bg-black/5 dark:bg-black/15 group-hover:opacity-0 transition-opacity duration-300" />
-                    </>
-                  ) : (
-                    <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-pill-bg/50">
-                      <span className="font-sora font-bold text-lg text-text-primary mb-2">
-                        {project.title}
-                      </span>
-                      <span className="text-xs font-medium text-text-secondary">
-                        Project visuals coming soon
-                      </span>
-                    </div>
-                  )}
+                    ) : (
+                      <div className="aspect-[16/10] w-full rounded-2xl border border-card-border shadow-sm flex flex-col items-center justify-center p-8 text-center bg-pill-bg/50">
+                        <span className="font-sora font-bold text-lg text-text-primary mb-2">
+                          {project.title}
+                        </span>
+                        <span className="text-xs font-medium text-text-secondary">
+                          Project visuals coming soon
+                        </span>
+                      </div>
+                    );
+                  })()}
                 </div>
 
                 {/* Content side */}

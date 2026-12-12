@@ -25,7 +25,7 @@ export const Header: React.FC = () => {
       <div className="max-w-6xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between">
         {/* Logo/Name */}
         <Link href="/" className="font-sora font-semibold text-text-primary tracking-tight hover:opacity-80 transition-opacity">
-          Devadharsini<span className="text-accent font-black">.</span>
+          Devadharsini S
         </Link>
 
         {/* Desktop Nav Links */}

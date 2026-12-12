@@ -3,12 +3,14 @@
     "title": "AWS Certified AI Practitioner",
     "issuer": "Amazon Web Services (AWS)",
     "year": "2026",
+    "badge": "/images/aws_badge.png",
     "link": "https://cp.certmetrics.com/amazon/en/public/verify/credential/423e5125a3f5402b94fe1609d0d835b1"
   },
   {
     "title": "Prompt Engineering Mastery Course",
     "issuer": "Udemy",
-    "year": "2026"
+    "year": "2026",
+    "link": "https://www.udemy.com/certificate/UC-bda07214-c305-453d-8e17-6de393e69e22/"
   },
   {
     "title": "Mastering DSA using C and C++",

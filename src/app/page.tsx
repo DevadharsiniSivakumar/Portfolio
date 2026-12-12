@@ -7,7 +7,6 @@ import { SkillsSection } from "@/components/sections/SkillsSection";
 import { ProfilesSection } from "@/components/sections/ProfilesSection";
 import { AchievementsSection } from "@/components/sections/AchievementsSection";
 import { ResearchSection } from "@/components/sections/ResearchSection";
-import { GallerySection } from "@/components/sections/GallerySection";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { Footer } from "@/components/Footer";
 
@@ -22,7 +21,6 @@ export default function Home() {
       <ProfilesSection />
       <AchievementsSection />
       <ResearchSection />
-      <GallerySection />
       <ContactSection />
       <Footer />
     </div>

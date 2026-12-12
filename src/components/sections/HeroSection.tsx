@@ -85,7 +85,7 @@ export const HeroSection: React.FC = () => {
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-2xl overflow-hidden border border-card-border shadow-xl bg-card-bg"
+            className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-2xl overflow-hidden border border-card-border shadow-sm dark:shadow-xl bg-slate-100 dark:bg-card-bg"
           >
             <Image
               src="/images/professional_portrait.jpeg"
@@ -95,7 +95,7 @@ export const HeroSection: React.FC = () => {
               className="object-cover transition-transform duration-700 hover:scale-105"
               sizes="(max-width: 1024px) 256px, 384px"
             />
-            <div className="absolute inset-0 border border-white/5 pointer-events-none" />
+            <div className="absolute inset-0 border border-black/5 dark:border-white/5 pointer-events-none" />
           </motion.div>
         </div>
       </div>
