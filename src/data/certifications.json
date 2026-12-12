@@ -10,12 +10,14 @@
     "title": "Prompt Engineering Mastery Course",
     "issuer": "Udemy",
     "year": "2026",
+    "badge": "/images/logo-udemy.svg",
     "link": "https://www.udemy.com/certificate/UC-bda07214-c305-453d-8e17-6de393e69e22/"
   },
   {
     "title": "Mastering DSA using C and C++",
     "issuer": "Udemy",
     "year": "2025",
+    "badge": "/images/logo-udemy.svg",
     "credentialId": "UDEMY-DSA-992",
     "link": "https://www.udemy.com/certificate/UC-0ae4451a-0d99-409a-8194-902a0ec5d52c/"
   },
@@ -23,6 +25,7 @@
     "title": "Machine Learning with Python",
     "issuer": "IBM",
     "year": "2025",
+    "badge": "/images/ibm_logo.jpg",
     "credentialId": "IBM-ML-PY-883",
     "link": "https://coursera.org/share/bfa78dc7c9ea518cf48d44b7e2949829"
   },
@@ -30,6 +33,7 @@
     "title": "Crash Course on Python",
     "issuer": "Google",
     "year": "2024",
+    "badge": "/images/google_logo.avif",
     "credentialId": "GOOGLE-PY-102",
     "link": "https://coursera.org/share/d67dd3c13d247155260d3d4bf5e11d5d"
   }
